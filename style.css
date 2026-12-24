@@ -1,0 +1,64 @@
+:root{
+    --speed : 1;
+}
+
+.machine{
+    background-color: peru;
+    height: 300px ;
+    width: 900px;
+    border: dashed brown 3px;
+    margin: 50px;
+    display: flex;
+   
+}
+.slot{
+    height: 250px;
+    width: 250px;
+    background-color: beige;
+    margin: 20px;
+    border: solid darkblue 2px;
+    overflow: hidden;
+    text-align: center;
+    font-size: 120px;
+    line-height: 250px;
+    
+   
+}
+.slot .value{
+   
+    animation: slotspin ;
+    animation-iteration-count:  infinite ;
+    animation-duration:  calc(1s/var(--speed));
+    animation-timing-function: linear;
+}
+.button{
+    padding: 10px 20px;
+    margin: 50px;
+    font-size: 20px;
+    border-radius: 8px;
+    color: beige;
+    
+}
+
+#btnStart{
+    background-color: green;
+}
+#btnStop{
+    background-color: brown;
+}
+#playResult{
+    color: chocolate;
+    margin: 20px;
+    font-size: 40px;
+    font-style: bold;
+    text-align: center;
+}
+
+@keyframes slotspin{
+    0%{
+        transform: translateY(-200px);
+    }
+    100%{
+        transform: translateY(200px);
+    }
+}
